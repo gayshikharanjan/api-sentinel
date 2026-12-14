@@ -106,3 +106,19 @@ Run the backend suite:
 ```powershell
 npm test
 ```
+
+
+## Application Screenshots
+
+### 1. Dashboard
+![Dashboard](./screenshots/dashboard.png)
+
+### 2. Endpoints
+![Endpoints](./screenshots/endpoints.png)
+
+### 3. Add Endpoint
+![Add Endpoint](./screenshots/add-endpoint.png)
+
+### 4. Monitoring History
+![Monitoring History](./screenshots/monitoring-history.png)
+
